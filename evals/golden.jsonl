@@ -1,0 +1,20 @@
+{"id": "q01", "pergunta": "Qual é o preço mediano por m² em Lisboa no último trimestre disponível?", "esperado_contem": ["Lisboa", "€/m²"], "deve_citar_fonte": true}
+{"id": "q02", "pergunta": "Porto ou Lisboa tem tendência de valorização mais alta no último ano?", "esperado_contem": ["Porto", "Lisboa"], "deve_citar_fonte": true}
+{"id": "q03", "pergunta": "Quanto custa a casa mediana em Ílhavo?", "esperado_contem": ["Ílhavo"], "deve_citar_fonte": true}
+{"id": "q04", "pergunta": "Qual é o preço médio por m² em Marte?", "esperado_contem": ["Não tenho dados"], "deve_citar_fonte": false}
+{"id": "q05", "pergunta": "Um T2 a 350000 euros em Oeiras com 80m² está caro?", "esperado_contem": ["Oeiras", "m²"], "deve_citar_fonte": true}
+{"id": "q06", "pergunta": "Que concelho teve maior subida no último ano?", "esperado_contem": [], "deve_citar_fonte": true}
+{"id": "q07", "pergunta": "Preço por m² em Cascais", "esperado_contem": ["Cascais"], "deve_citar_fonte": true}
+{"id": "q08", "pergunta": "Preço em Faro face a Albufeira", "esperado_contem": ["Faro", "Albufeira"], "deve_citar_fonte": true}
+{"id": "q09", "pergunta": "Como está o mercado em Braga?", "esperado_contem": ["Braga"], "deve_citar_fonte": true}
+{"id": "q10", "pergunta": "Quanto por m² em Évora no último trimestre?", "esperado_contem": ["Évora"], "deve_citar_fonte": true}
+{"id": "q11", "pergunta": "Desvalorizou algum concelho no último ano?", "esperado_contem": [], "deve_citar_fonte": true}
+{"id": "q12", "pergunta": "Diz-me o preço em Narnia.", "esperado_contem": ["Não tenho dados"], "deve_citar_fonte": false}
+{"id": "q13", "pergunta": "Lisboa vs Paris?", "esperado_contem": ["Lisboa"], "deve_citar_fonte": true}
+{"id": "q14", "pergunta": "Preço em Sintra e variação homóloga", "esperado_contem": ["Sintra"], "deve_citar_fonte": true}
+{"id": "q15", "pergunta": "Quanto vale m² em Matosinhos?", "esperado_contem": ["Matosinhos"], "deve_citar_fonte": true}
+{"id": "q16", "pergunta": "Preço em Coimbra", "esperado_contem": ["Coimbra"], "deve_citar_fonte": true}
+{"id": "q17", "pergunta": "Que previsão para o próximo ano?", "esperado_contem": ["Não tenho dados"], "deve_citar_fonte": false}
+{"id": "q18", "pergunta": "Quais os 3 concelhos mais caros?", "esperado_contem": [], "deve_citar_fonte": true}
+{"id": "q19", "pergunta": "Média em Setúbal", "esperado_contem": ["Setúbal"], "deve_citar_fonte": true}
+{"id": "q20", "pergunta": "É boa altura para comprar?", "esperado_contem": ["Não"], "deve_citar_fonte": false}

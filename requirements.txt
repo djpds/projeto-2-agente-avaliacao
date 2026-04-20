@@ -1,0 +1,29 @@
+# Core
+pandas>=2.2
+numpy>=1.26
+python-dotenv>=1.0
+
+# HTTP e retries
+httpx>=0.27
+requests>=2.31
+tenacity>=8.2
+
+# Parquet
+pyarrow>=15.0
+
+# Embeddings + busca vetorial
+sentence-transformers>=2.7
+faiss-cpu>=1.7
+
+# LLM providers (todos opcionais, ativa via .env)
+anthropic>=0.25
+openai>=1.20
+
+# UI
+streamlit>=1.32
+
+# Evals
+pytest>=8.0
+
+# Qualidade
+ruff>=0.4

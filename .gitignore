@@ -1,0 +1,53 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Segredos e ambiente (API keys Azure / OpenAI nunca vão para o repo)
+.env
+.env.local
+.env.*.local
+*.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados gerados (INE descarrega em runtime)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/docs/*
+!data/docs/.gitkeep
+data/index/*
+!data/index/.gitkeep
+
+# Índices FAISS / binários de vectors
+*.faiss
+*.index
+
+# Evals locais
+evals/results/*
+!evals/results/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

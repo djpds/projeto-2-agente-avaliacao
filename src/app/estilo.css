@@ -1,0 +1,121 @@
+/* Tema base, sóbrio, navy + cinzas. Igual ao P1 para coerência. */
+:root {
+    --azul-escuro: #0f2236;
+    --azul-medio: #1a3a5c;
+    --azul-claro: #4a6f96;
+    --texto: #1c2833;
+    --texto-suave: #67768a;
+    --linha: #e4e8ec;
+    --fundo-suave: #fafbfc;
+    --branco: #ffffff;
+    --positivo: #1e7a48;
+    --negativo: #b3331e;
+}
+
+#MainMenu, footer { visibility: hidden; }
+header[data-testid="stHeader"] { background: transparent; }
+
+.main .block-container {
+    max-width: 940px;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    color: var(--texto);
+}
+h1, h2, h3, h4 {
+    color: var(--azul-escuro);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+h1 { font-size: 1.85rem; margin-bottom: 0.25rem; }
+h2 { font-size: 1.25rem; margin-top: 1.75rem; }
+h3 { font-size: 1.05rem; }
+
+[data-testid="stCaptionContainer"], small {
+    color: var(--texto-suave);
+    font-size: 0.86rem;
+}
+
+[data-testid="stSidebar"] {
+    background: var(--fundo-suave);
+    border-right: 1px solid var(--linha);
+}
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--texto-suave);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.stSelectbox div[data-baseweb="select"],
+.stTextInput div[data-baseweb="input"],
+.stSlider > div {
+    border-radius: 6px;
+}
+
+.stButton > button, .stFormSubmitButton > button {
+    border-radius: 6px;
+    border: 1px solid var(--linha);
+    font-weight: 500;
+}
+.stButton > button[kind="primary"], .stFormSubmitButton > button[kind="primary"] {
+    background: var(--azul-escuro);
+    color: var(--branco);
+    border-color: var(--azul-escuro);
+}
+
+hr { border-color: var(--linha); margin: 1.5rem 0; }
+
+[data-testid="stExpander"] {
+    border: 1px solid var(--linha);
+    border-radius: 6px;
+    background: var(--fundo-suave);
+}
+
+/* Bloco com a resposta do agente em formato de cartão. */
+.resposta-agente {
+    background: var(--branco);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin-top: 0.5rem;
+    line-height: 1.55;
+}
+.resposta-agente strong { color: var(--azul-escuro); }
+
+/* Chip para fontes citadas. */
+.fonte-chip {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    margin: 0.15rem 0.25rem 0.15rem 0;
+    border-radius: 999px;
+    background: var(--fundo-suave);
+    border: 1px solid var(--linha);
+    color: var(--texto-suave);
+    font-size: 0.72rem;
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Badge com info do modelo. */
+.meta-pill {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    margin-right: 0.4rem;
+    border-radius: 999px;
+    background: var(--azul-escuro);
+    color: var(--branco);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+}
+.meta-pill-soft {
+    background: var(--fundo-suave);
+    border: 1px solid var(--linha);
+    color: var(--texto-suave);
+}
